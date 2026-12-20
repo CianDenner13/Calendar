@@ -2,653 +2,329 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DCU Timetable - MEC1002 Electrical Power & Electromechanical Systems//EN
 X-WR-CALNAME:MEC1002 Electrical Power & Electromechanical Systems
-DTSTAMP:20260821T011010Z
+DTSTAMP:20261220T163410Z
 BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260113T160000Z
-DTEND:20260113T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260120T160000Z
-DTEND:20260120T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260127T160000Z
-DTEND:20260127T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260203T160000Z
-DTEND:20260203T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260210T160000Z
-DTEND:20260210T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260217T160000Z
-DTEND:20260217T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260303T160000Z
-DTEND:20260303T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260310T160000Z
-DTEND:20260310T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-8@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260317T160000Z
-DTEND:20260317T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-9@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260324T160000Z
-DTEND:20260324T170000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-10@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260331T150000Z
-DTEND:20260331T160000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:bba1b14a-133d-46fd-b88a-ba70bfff0928-11@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260407T150000Z
-DTEND:20260407T160000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
-LOCATION:GLA.HG23
-END:VEVENT
-BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-20270112T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270112T160000Z
 DTEND:20270112T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:1b5649c0-d9a8-48e6-908e-bcc13e32784c-20270119T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270119T160000Z
 DTEND:20270119T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f3403128-6e27-4065-b05d-e2fd5b047a67-20270126T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270126T160000Z
 DTEND:20270126T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:bd290468-dd8d-416c-a93f-5893976a8300-20270202T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270202T160000Z
 DTEND:20270202T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:529ed95d-eedc-4c2a-95c7-e81cbc031693-20270209T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270209T160000Z
 DTEND:20270209T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:5615221e-0bc6-4d0e-8fe8-ef8239777880-20270216T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270216T160000Z
 DTEND:20270216T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:20ea54e8-b983-401f-8602-ef0fd2288f23-20270302T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270302T160000Z
 DTEND:20270302T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f49adcc8-3891-4e47-a4e0-5b920c26d976-20270309T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270309T160000Z
 DTEND:20270309T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-8@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:bcbef87d-d76e-4908-84e6-e3e657c0247e-20270316T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270316T160000Z
 DTEND:20270316T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-9@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:4c25a51f-336e-4509-8730-fa2e04e0bfd1-20270323T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270323T160000Z
 DTEND:20270323T170000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-10@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:33566912-322b-4534-aab9-9be0a561277a-20270330T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270330T150000Z
 DTEND:20270330T160000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:d3a7a927-6bab-4d84-81d6-f4826ef165dd-11@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f628c87d-ca22-4d6a-a23d-809266f56746-20270406T160000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270406T150000Z
 DTEND:20270406T160000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Lecture with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260112T100000Z
-DTEND:20260112T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260119T100000Z
-DTEND:20260119T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260126T100000Z
-DTEND:20260126T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260202T100000Z
-DTEND:20260202T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260209T100000Z
-DTEND:20260209T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260216T100000Z
-DTEND:20260216T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260302T100000Z
-DTEND:20260302T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260309T100000Z
-DTEND:20260309T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-8@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260316T100000Z
-DTEND:20260316T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-9@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260323T100000Z
-DTEND:20260323T110000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-10@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260330T090000Z
-DTEND:20260330T100000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:6c79a2b8-fa49-4609-b504-a484bac49e99-11@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260406T090000Z
-DTEND:20260406T100000Z
-SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
-LOCATION:GLA.CG12
-END:VEVENT
-BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:3cb208d4-43d1-425a-b9ba-6bcfefb380e3-20270111T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270111T100000Z
 DTEND:20270111T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:06981403-5b92-4218-a878-d7ade9d42562-20270118T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270118T100000Z
 DTEND:20270118T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:0c3a7b5b-a944-4b0f-bbd2-5efe7caa20fc-20270125T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270125T100000Z
 DTEND:20270125T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:13ed7d2e-0147-4335-813e-e95a41e9c6d2-20270201T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270201T100000Z
 DTEND:20270201T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:e64fdacd-5acc-473b-b012-b9b6abb3e074-20270208T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270208T100000Z
 DTEND:20270208T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:674c792d-0109-4105-a616-7ffdebe228b3-20270215T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270215T100000Z
 DTEND:20270215T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:6cf082e7-650f-4484-9b46-8489131c0e55-20270301T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270301T100000Z
 DTEND:20270301T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:af327d74-7ce6-460c-8ab2-bb86a34f4654-20270308T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270308T100000Z
 DTEND:20270308T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-8@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:0b7cf09b-eca1-422e-bdf5-1017e4e8b646-20270315T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270315T100000Z
 DTEND:20270315T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-9@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:a5248352-6e6e-42a3-a73d-084c646406a5-20270322T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270322T100000Z
 DTEND:20270322T110000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-10@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:50e3246f-8ff0-48ac-abfd-ea2ee632bbd6-20270329T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270329T090000Z
 DTEND:20270329T100000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:c50d6537-6721-4835-a334-f64ed0bc449b-11@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:2ad59cf4-7c17-49e2-b3d1-51e720436956-20270405T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270405T090000Z
 DTEND:20270405T100000Z
 SUMMARY:Lecture: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12\nLocation UserText5: Glasnevin Campus\, Henry Grattan Building
+DESCRIPTION:Lecture with Kent N. in GLA.CG12\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.CG12
 LOCATION:GLA.CG12
 END:VEVENT
 BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260116T120000Z
-DTEND:20260116T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260123T120000Z
-DTEND:20260123T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260306T120000Z
-DTEND:20260306T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260313T120000Z
-DTEND:20260313T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260320T120000Z
-DTEND:20260320T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260327T120000Z
-DTEND:20260327T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260403T110000Z
-DTEND:20260403T120000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:2af764d3-9d95-4ec7-b239-1206a036193f-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260410T110000Z
-DTEND:20260410T120000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:657db554-6df6-4b48-aeb1-ff6249391513-20270112T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270112T150000Z
 DTEND:20270112T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:b7be0a33-0260-473a-9fab-c33496857f26-20270119T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270119T150000Z
 DTEND:20270119T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f9de8cdf-686f-4536-b705-fd84bbfb4771-20270302T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270302T150000Z
 DTEND:20270302T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:733604b0-8908-40e7-8204-f35fdb05aecf-20270309T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270309T150000Z
 DTEND:20270309T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:bc82c9b6-6d8e-4b7c-8109-ce167264fc0a-20270316T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270316T150000Z
 DTEND:20270316T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:2e5aaecc-0121-4bab-b5eb-cfd540909ea2-20270323T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270323T150000Z
 DTEND:20270323T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:69d46e07-1a20-49ce-99ac-b09af57e968f-20270330T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270330T140000Z
 DTEND:20270330T150000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:657db554-6df6-4b48-aeb1-ff6249391513-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:8c5ca641-517f-49d8-bf7e-90f8129ece17-20270406T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270406T140000Z
 DTEND:20270406T150000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23\nLocation UserText5: Glasnevin Campus\, Alice Reeves Building
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
 LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:174a304e-4f4a-4dfc-a920-e805f135ca0c-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260130T120000Z
-DTEND:20260130T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:174a304e-4f4a-4dfc-a920-e805f135ca0c-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260206T120000Z
-DTEND:20260206T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:174a304e-4f4a-4dfc-a920-e805f135ca0c-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260213T120000Z
-DTEND:20260213T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:174a304e-4f4a-4dfc-a920-e805f135ca0c-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260220T120000Z
-DTEND:20260220T130000Z
-SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.QG27\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.QG27\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.QG27
-END:VEVENT
-BEGIN:VEVENT
-UID:611706c4-9a22-412e-a5e3-7c127357930f-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:611706c4-9a22-412e-a5e3-7c127357930f-20270126T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270126T150000Z
 DTEND:20270126T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.XG21\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.XG21\nLocation UserText5: Glasnevin Campus\, Lonsdale Building
-LOCATION:GLA.XG21
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
+LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:611706c4-9a22-412e-a5e3-7c127357930f-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:8bf2fad0-4b82-4e65-b297-3d8073f6d00e-20270202T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270202T150000Z
 DTEND:20270202T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.XG21\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.XG21\nLocation UserText5: Glasnevin Campus\, Lonsdale Building
-LOCATION:GLA.XG21
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
+LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:611706c4-9a22-412e-a5e3-7c127357930f-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:2ce0b24a-45ab-49ab-8e86-df1e2ebf1f0c-20270209T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270209T150000Z
 DTEND:20270209T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.XG21\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.XG21\nLocation UserText5: Glasnevin Campus\, Lonsdale Building
-LOCATION:GLA.XG21
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
+LOCATION:GLA.HG23
 END:VEVENT
 BEGIN:VEVENT
-UID:611706c4-9a22-412e-a5e3-7c127357930f-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:9f14cf6c-5f4d-45e5-847d-e02b3610bcc2-20270216T150000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270216T150000Z
 DTEND:20270216T160000Z
 SUMMARY:Tutorial: MEC1002 Electrical Power & Electromechanical Systems
-DESCRIPTION:Tutorial with Kent N. in GLA.XG21\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.XG21\nLocation UserText5: Glasnevin Campus\, Lonsdale Building
-LOCATION:GLA.XG21
+DESCRIPTION:Tutorial with Kent N. in GLA.HG23\n\nModule: MEC1002 Electrical Power & Electromechanical Systems\nStaff: Kent N.\nLocation: GLA.HG23
+LOCATION:GLA.HG23
 END:VEVENT
 END:VCALENDAR

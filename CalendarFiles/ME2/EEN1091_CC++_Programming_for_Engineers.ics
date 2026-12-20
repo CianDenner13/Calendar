@@ -2,653 +2,329 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//DCU Timetable - EEN1091 C/C++ Programming for Engineers//EN
 X-WR-CALNAME:EEN1091 C/C++ Programming for Engineers
-DTSTAMP:20260821T011010Z
+DTSTAMP:20261220T163410Z
 BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260114T090000Z
-DTEND:20260114T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260121T090000Z
-DTEND:20260121T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260128T090000Z
-DTEND:20260128T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260204T090000Z
-DTEND:20260204T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260211T090000Z
-DTEND:20260211T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260218T090000Z
-DTEND:20260218T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260304T090000Z
-DTEND:20260304T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260311T090000Z
-DTEND:20260311T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-8@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260318T090000Z
-DTEND:20260318T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-9@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260325T090000Z
-DTEND:20260325T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-10@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260401T080000Z
-DTEND:20260401T090000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:d8df28d0-baad-476d-a119-6d23358de566-11@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260408T080000Z
-DTEND:20260408T090000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f0121096-dc26-4e87-95db-a1414fb4d001-20270113T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270113T090000Z
 DTEND:20270113T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:4c88409e-9e85-490d-8550-2e9c2ceff845-20270120T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270120T090000Z
 DTEND:20270120T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:e6b3ff28-23c2-4986-a6a9-594c9c2dfc7b-20270127T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270127T090000Z
 DTEND:20270127T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:ce67e4ad-5f85-47dd-80ae-7b49500a7b54-20270203T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270203T090000Z
 DTEND:20270203T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:26d6416e-8222-4df1-b01d-57a535790832-20270210T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270210T090000Z
 DTEND:20270210T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:2826c655-19b0-46a0-aa9a-87be081dd78b-20270217T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270217T090000Z
 DTEND:20270217T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:9387472e-eb5f-4e0e-ac69-601220ca595f-20270303T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270303T090000Z
 DTEND:20270303T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:53edcc7e-8f9b-40fc-9c66-74fb417b2ab9-20270310T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270310T090000Z
 DTEND:20270310T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-8@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:183abb03-459a-42b9-a5bb-a40163f25d64-20270317T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270317T090000Z
 DTEND:20270317T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-9@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:a4042170-5b9c-4195-a2e1-fed41a4fac03-20270324T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270324T090000Z
 DTEND:20270324T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-10@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:3d4bb7d6-7fc0-49c0-9cc4-e4ea7beda4fc-20270331T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270331T080000Z
 DTEND:20270331T090000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:f0121096-dc26-4e87-95db-a1414fb4d001-11@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:fb5fb607-8877-448a-8114-be9c6296db56-20270407T090000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270407T080000Z
 DTEND:20270407T090000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260114T170000Z
-DTEND:20260114T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260121T170000Z
-DTEND:20260121T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260128T170000Z
-DTEND:20260128T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260204T170000Z
-DTEND:20260204T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260211T170000Z
-DTEND:20260211T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260218T170000Z
-DTEND:20260218T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260304T170000Z
-DTEND:20260304T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260311T170000Z
-DTEND:20260311T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-8@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260318T170000Z
-DTEND:20260318T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-9@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260325T170000Z
-DTEND:20260325T180000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-10@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260401T160000Z
-DTEND:20260401T170000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:a385f24d-be74-4d72-a777-80f3d9dd9835-11@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260408T160000Z
-DTEND:20260408T170000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-20270115T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270115T110000Z
 DTEND:20270115T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:583dab31-c55a-48df-ae03-2df3623d63cc-20270122T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270122T110000Z
 DTEND:20270122T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:39b6374a-790d-4550-bd6c-59a3689871e5-20270129T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270129T110000Z
 DTEND:20270129T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:9072d862-5809-49c9-a245-222a1dfbd186-20270205T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270205T110000Z
 DTEND:20270205T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:8798b554-6360-4554-be1a-7589c81f8d21-20270212T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270212T110000Z
 DTEND:20270212T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:effa8dc9-525b-4102-8526-d6743d706540-20270219T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270219T110000Z
 DTEND:20270219T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:941e55a1-5de4-4add-b1f0-dba81e297fc1-20270305T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270305T110000Z
 DTEND:20270305T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:b660b61a-938f-4945-89f7-67a2dda8a5e0-20270312T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270312T110000Z
 DTEND:20270312T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-8@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:818d05eb-ff86-4b95-8c62-f25ef5a97976-20270319T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270319T110000Z
 DTEND:20270319T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-9@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:51c87744-99a2-43b9-9224-aa78e745d76a-20270326T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270326T110000Z
 DTEND:20270326T120000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-10@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:2cd0d894-e399-48a3-98ff-aac3bd38855d-20270402T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270402T100000Z
 DTEND:20270402T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:c41a4c5d-d683-416b-b840-fe3c20b61dc4-11@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:30ebef95-f47b-46f8-b99a-dd33368be4bf-20270409T110000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270409T100000Z
 DTEND:20270409T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-0@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260116T100000Z
-DTEND:20260116T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-1@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260123T100000Z
-DTEND:20260123T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-2@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260130T100000Z
-DTEND:20260130T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-3@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260206T100000Z
-DTEND:20260206T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-4@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260213T100000Z
-DTEND:20260213T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-5@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260220T100000Z
-DTEND:20260220T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-6@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260306T100000Z
-DTEND:20260306T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-7@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260313T100000Z
-DTEND:20260313T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-8@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260320T100000Z
-DTEND:20260320T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-9@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260327T100000Z
-DTEND:20260327T110000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-10@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260403T090000Z
-DTEND:20260403T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca22506-6a9b-455d-858c-418a7e81e415-11@dcu-timetable
-DTSTAMP:20260821T011010Z
-DTSTART:20260410T090000Z
-DTEND:20260410T100000Z
-SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
-LOCATION:GLA.Q121
-END:VEVENT
-BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-0@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:4fe4c195-3e04-4f05-806f-7426013e5334-20270115T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270115T100000Z
 DTEND:20270115T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-1@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:eead70ae-6a27-4946-b96f-348a7ab586a0-20270122T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270122T100000Z
 DTEND:20270122T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-2@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:98c58be1-6476-41ad-ab4b-7577d4969a3a-20270129T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270129T100000Z
 DTEND:20270129T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-3@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:07c46ad6-c1e9-4855-abc7-c748e3e9a75d-20270205T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270205T100000Z
 DTEND:20270205T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-4@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:1174787c-f04a-4ee2-bd45-9498c9c41bbf-20270212T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270212T100000Z
 DTEND:20270212T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-5@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:1a407f29-3ce3-4e96-a982-6d4370680f83-20270219T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270219T100000Z
 DTEND:20270219T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-6@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:20b2a022-1d8e-45b7-894f-5920873d9dee-20270305T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270305T100000Z
 DTEND:20270305T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-7@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:cdbe9f56-9895-468a-b9a3-c9fe06cded1b-20270312T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270312T100000Z
 DTEND:20270312T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-8@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:9ec83eec-391c-48d6-97e5-3e10d90d3466-20270319T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270319T100000Z
 DTEND:20270319T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-9@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:f9b5f35a-5a5a-40ac-b24c-a0ab78bcc92e-20270326T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270326T100000Z
 DTEND:20270326T110000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-10@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:77e45903-81a9-448c-af42-dc00b64719cd-20270402T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270402T090000Z
 DTEND:20270402T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 BEGIN:VEVENT
-UID:4fe4c195-3e04-4f05-806f-7426013e5334-11@dcu-timetable
-DTSTAMP:20260821T011010Z
+UID:66ccb785-7768-4b22-831b-c49362c140ce-20270409T100000@dcu-timetable
+DTSTAMP:20261220T163410Z
 DTSTART:20270409T090000Z
 DTEND:20270409T100000Z
 SUMMARY:Lecture: EEN1091 C/C++ Programming for Engineers
-DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121\nLocation UserText5: Glasnevin Campus\, DCU Business School
+DESCRIPTION:Lecture with McArdle C in GLA.Q121\n\nModule: EEN1091 C/C++ Programming for Engineers\nStaff: McArdle C\nLocation: GLA.Q121
 LOCATION:GLA.Q121
 END:VEVENT
 END:VCALENDAR
